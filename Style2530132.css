@@ -1,0 +1,78 @@
+/* Tag selector */
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+/* ID selector */
+#about {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Class selector */
+.card {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+}
+
+/* Group selector */
+h1, h2 {
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: black;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+/* Descendant selector */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Pseudo-class */
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Child selector */
+section > h2 {
+    color: darkblue;
+}
+
+/* Form styling */
+form {
+    margin: 20px;
+}
+
+input, textarea {
+    margin-bottom: 10px;
+    padding: 5px;
+    width: 200px;
+}
+
+/* Box model */
+section {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
